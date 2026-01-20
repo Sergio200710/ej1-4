@@ -1,0 +1,44 @@
+h1{
+    text-align: center;
+    color: #333;
+}
+.tarjeta{
+    width: 300px;
+    height: 200px;
+}
+
+.tarjeta-simple{
+    background-color: #f9f9f9;
+    border-radius:15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin : 20px;
+    margin: auto ;
+    padding: 20px;
+
+}
+.tarjeta-degradado{
+    background : linear-gradient(45deg, #6a11cb 0%, #2575fc 100%);
+    color : white;
+    margin:auto;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 15px;
+}
+.tarjeta-imagen{
+    background-size: cover;
+    color: grey;
+    margin:auto;
+    padding: 20px;
+    border-radius: 15px;
+    background:linear-gradient(45deg,#57585a 0%,#242222 100%);
+}
+.circulo{
+    width: 120px;
+    height: 100px;
+    border-radius: 70%;
+    background-color: #db490e;
+    margin: 20px auto;
+    line-height: 101px;
+    color: white;
+    text-align: center;
+}
